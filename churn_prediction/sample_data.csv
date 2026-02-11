@@ -1,0 +1,5 @@
+customer_id,tenure,monthly_charges,total_charges,contract_type,payment_method,support_tickets,churn
+C001,12,500,6000,monthly,upi,3,1
+C002,36,300,10800,yearly,card,0,0
+C003,6,700,4200,monthly,cod,5,1
+C004,48,250,12000,yearly,upi,1,0

@@ -1,0 +1,31 @@
+text,intent
+hello,greeting
+hi there,greeting
+good morning,greeting
+what is your pricing,pricing_query
+tell me the price,pricing_query
+how much does it cost,pricing_query
+i want product details,product_info
+explain your features,product_info
+my app is not working,technical_issue
+there is a bug in system,technical_issue
+i cannot login,account_issue
+reset my password,account_issue
+cancel my subscription,subscription_cancel
+i want to stop service,subscription_cancel
+i want a refund,refund_request
+money not returned,refund_request
+payment failed,payment_issue
+my card was charged twice,payment_issue
+add dark mode,feature_request
+i have a suggestion,feature_request
+this service is bad,complaint
+very poor experience,complaint
+great service,positive_feedback
+i love this app,positive_feedback
+i am unhappy,negative_feedback
+this is frustrating,negative_feedback
+connect me to agent,human_handoff
+i want human support,human_handoff
+bye,goodbye
+see you later,goodbye

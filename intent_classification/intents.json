@@ -1,0 +1,18 @@
+{
+  "intents": [
+    "greeting",
+    "pricing_query",
+    "product_info",
+    "technical_issue",
+    "account_issue",
+    "subscription_cancel",
+    "refund_request",
+    "payment_issue",
+    "feature_request",
+    "complaint",
+    "positive_feedback",
+    "negative_feedback",
+    "human_handoff",
+    "goodbye"
+  ]
+}
